@@ -1,0 +1,153 @@
+{
+  "statueLandscape": {
+    "src": "/images/destinations/statue-landscape.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Statue of Unity across the Narmada valley in Ekta Nagar, Gujarat",
+    "credit": "Pradeep717",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity_from_3km_distance.jpg"
+  },
+  "statueNarmada": {
+    "src": "/images/destinations/statue-narmada.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Statue of Unity viewed from the opposite bank of the Narmada River",
+    "credit": "Pradeep717",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity_-_View_from_the_other_bank_of_Narmada.jpg"
+  },
+  "statuePortrait": {
+    "src": "/images/destinations/statue-portrait.webp",
+    "width": 1280,
+    "height": 1920,
+    "alt": "The Statue of Unity in Kevadiya, Gujarat, dedicated to Sardar Vallabhbhai Patel",
+    "credit": "Snehrashmi",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity.jpg"
+  },
+  "statueFull": {
+    "src": "/images/destinations/statue-full.webp",
+    "width": 1920,
+    "height": 1294,
+    "alt": "Full-length view of the Statue of Unity against the sky",
+    "credit": "Veera.sj",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Full_Length_shot_of_The_Statue_of_Unity.jpg"
+  },
+  "statueLowAngle": {
+    "src": "/images/destinations/statue-low-angle.webp",
+    "width": 1280,
+    "height": 1920,
+    "alt": "Looking up at the Statue of Unity in Ekta Nagar",
+    "credit": "LIFEUNCUT",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:THE_STATUE_OF_UNITY.jpg"
+  },
+  "statueNight": {
+    "src": "/images/destinations/statue-night.webp",
+    "width": 1920,
+    "height": 1281,
+    "alt": "Statue of Unity illuminated in the evening at Kevadiya, Gujarat",
+    "credit": "AAK1969",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity,_Kevadiya,_Gujarat.jpg"
+  },
+  "statueClose": {
+    "src": "/images/destinations/statue-close.webp",
+    "width": 1920,
+    "height": 1280,
+    "alt": "Close scenic view of the Statue of Unity in Kevadia",
+    "credit": "Basavaraj M",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity_2.jpg"
+  },
+  "statueMid": {
+    "src": "/images/destinations/statue-mid.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Statue of Unity seen from a short distance with surrounding landscape",
+    "credit": "Coolshaurya",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity_C.jpg"
+  },
+  "sardarSarovarDam": {
+    "src": "/images/destinations/sardar-sarovar-dam.webp",
+    "width": 1920,
+    "height": 1440,
+    "alt": "Sardar Sarovar Dam on the Narmada River in Gujarat",
+    "credit": "Jaydantara",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sardar_Sarovar_Dam.jpg"
+  },
+  "statueLawns": {
+    "src": "/images/destinations/statue-lawns.webp",
+    "width": 852,
+    "height": 550,
+    "alt": "Landscaped lawns and gardens with the Statue of Unity in the distance",
+    "credit": "Notthebestusername",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_lawns.jpg"
+  },
+  "dualSharing": {
+    "src": "/images/rooms/dual-sharing.webp",
+    "width": 1600,
+    "height": 1066,
+    "alt": "Illustrative photograph of a clean dual sharing bedroom with white bedding and natural light",
+    "placeholder": true,
+    "illustrative": true,
+    "credit": "Pixabay / Pexels",
+    "license": "Pexels License",
+    "source": "https://www.pexels.com/photo/white-bed-linen-271624/"
+  },
+  "quadSharing": {
+    "src": "/images/rooms/quad-sharing.webp",
+    "width": 1024,
+    "height": 650,
+    "alt": "Illustrative photograph of a spacious family bedroom with two beds, suitable for four guests",
+    "placeholder": true,
+    "illustrative": true,
+    "credit": "Choice Hotels International, Inc.",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Comfort_guestroom_prototype,_November_2017.jpg"
+  },
+  "propertyExterior": {
+    "src": "/images/rooms/property-exterior.webp",
+    "width": 1600,
+    "height": 1066,
+    "alt": "Property Exterior — labelled representative image until an actual property photograph is added",
+    "placeholder": true
+  },
+  "propertyInterior": {
+    "src": "/images/rooms/property-interior.webp",
+    "width": 1600,
+    "height": 1066,
+    "alt": "Property Interior — labelled representative image until an actual property photograph is added",
+    "placeholder": true
+  },
+  "propertyCommon": {
+    "src": "/images/rooms/property-common.webp",
+    "width": 1600,
+    "height": 1066,
+    "alt": "Homestay Spaces — labelled representative image until an actual property photograph is added",
+    "placeholder": true
+  },
+  "jungleSafari": {
+    "src": "/images/destinations/jungle-safari.webp",
+    "width": 1500,
+    "height": 1125,
+    "alt": "Asiatic lion photographed at a jungle safari park in India",
+    "credit": "Paül14",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Asiatic_Lion.jpg"
+  },
+  "cactusGarden": {
+    "src": "/images/destinations/cactus-garden.webp",
+    "width": 1600,
+    "height": 2138,
+    "alt": "Golden barrel cactus in a cactus garden display",
+    "credit": "Astur",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kroenleinia_grusonii.jpg"
+  }
+}
