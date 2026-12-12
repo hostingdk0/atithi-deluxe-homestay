@@ -8,7 +8,7 @@ export const siteConfig = {
   seoTitle: "Atithi Deluxe Homestay | Homestay Near Statue of Unity",
   browserTitle: "Atithi Deluxe Homestay – Near Statue of Unity",
   description:
-    "Stay at Atithi Deluxe Homestay near the Statue of Unity, Ekta Nagar. Explore AC dual and quad sharing rooms, free Wi-Fi and WhatsApp booking enquiries.",
+    "Stay at Atithi Deluxe Homestay near the Statue of Unity, Ekta Nagar. Explore AC Quad Sharing Deluxe and Trio Sharing Deluxe rooms, free Wi-Fi and WhatsApp booking enquiries.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   phoneDisplay: "+91 9428321533",
   phoneDigits: "919428321533",
@@ -65,8 +65,8 @@ export const footerAttractions = [
 
 export const roomOptions = [
   "Any Room",
-  "Dual Sharing Room",
-  "Quad Sharing Room",
+  "Quad Sharing Deluxe Room",
+  "Trio Sharing Deluxe Room",
 ] as const;
 
 export type RoomOption = (typeof roomOptions)[number];

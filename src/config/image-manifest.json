@@ -89,27 +89,17 @@
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Statue_lawns.jpg"
   },
-  "dualSharing": {
-    "src": "/images/rooms/dual-sharing.webp",
+  "quadSharingDeluxe": {
+    "src": "/images/rooms/quad-sharing-deluxe.webp",
     "width": 1600,
     "height": 1066,
-    "alt": "Illustrative photograph of a clean dual sharing bedroom with white bedding and natural light",
-    "placeholder": true,
-    "illustrative": true,
-    "credit": "Pixabay / Pexels",
-    "license": "Pexels License",
-    "source": "https://www.pexels.com/photo/white-bed-linen-271624/"
+    "alt": "Quad Sharing Deluxe Room at Atithi Deluxe Homestay with two double beds"
   },
-  "quadSharing": {
-    "src": "/images/rooms/quad-sharing.webp",
-    "width": 1024,
-    "height": 650,
-    "alt": "Illustrative photograph of a spacious family bedroom with two beds, suitable for four guests",
-    "placeholder": true,
-    "illustrative": true,
-    "credit": "Choice Hotels International, Inc.",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Comfort_guestroom_prototype,_November_2017.jpg"
+  "trioSharingDeluxe": {
+    "src": "/images/rooms/trio-sharing-deluxe.webp",
+    "width": 1600,
+    "height": 1066,
+    "alt": "Trio Sharing Deluxe Room at Atithi Deluxe Homestay with a double bed and a single bed"
   },
   "propertyExterior": {
     "src": "/images/rooms/property-exterior.webp",
@@ -129,8 +119,7 @@
     "src": "/images/rooms/property-common.webp",
     "width": 1600,
     "height": 1066,
-    "alt": "Homestay Spaces — labelled representative image until an actual property photograph is added",
-    "placeholder": true
+    "alt": "Sitting area with chairs by the window at Atithi Deluxe Homestay"
   },
   "jungleSafari": {
     "src": "/images/destinations/jungle-safari.webp",

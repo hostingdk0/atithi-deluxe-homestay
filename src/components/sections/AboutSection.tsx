@@ -42,9 +42,9 @@ export function AboutSection() {
           <p className="mt-5 text-base leading-7 text-muted">
             Atithi Deluxe Homestay offers a welcoming and comfortable
             accommodation option for travellers visiting the Statue of Unity.
-            Located in Ekta Nagar, our homestay features air-conditioned dual
-            sharing and quad sharing rooms, making it a convenient choice for
-            couples, families and groups.
+            Located in Ekta Nagar, our homestay features air-conditioned Quad
+            Sharing Deluxe and Trio Sharing Deluxe rooms, making it a convenient
+            choice for families and groups.
           </p>
           <p className="mt-4 text-base leading-7 text-muted">
             Whether you are planning a short weekend getaway or exploring the

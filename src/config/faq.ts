@@ -12,7 +12,7 @@ export const faqs = [
   {
     question: "What types of rooms are available?",
     answer:
-      "We offer Dual Sharing Rooms for two guests and Quad Sharing Rooms for four guests.",
+      "We offer Quad Sharing Deluxe Rooms for four guests and Trio Sharing Deluxe Rooms for three guests.",
   },
   {
     question: "Are air-conditioned rooms available?",
@@ -30,7 +30,7 @@ export const faqs = [
   {
     question: "Can families and groups stay at the homestay?",
     answer:
-      "Yes, our dual sharing and quad sharing accommodation options are suitable for couples, families and small groups.",
+      "Yes, our Quad Sharing Deluxe and Trio Sharing Deluxe rooms are suitable for families and small groups.",
   },
   {
     question: "What tourist attractions can I visit nearby?",

@@ -153,22 +153,6 @@ const downloads = [
 
 const placeholderRooms = [
   {
-    key: "dualSharing",
-    file: "dual-sharing.webp",
-    title: "Dual Sharing Room",
-    subtitle: "Representative image",
-    note: "Replace with an actual property photograph",
-    occupancy: "2 Guests",
-  },
-  {
-    key: "quadSharing",
-    file: "quad-sharing.webp",
-    title: "Quad Sharing Room",
-    subtitle: "Representative image",
-    note: "Replace with an actual property photograph",
-    occupancy: "4 Guests",
-  },
-  {
     key: "propertyExterior",
     file: "property-exterior.webp",
     title: "Property Exterior",
@@ -182,14 +166,6 @@ const placeholderRooms = [
     title: "Property Interior",
     subtitle: "Image slot",
     note: "Add an actual interior photograph of Atithi Deluxe Homestay",
-    occupancy: "",
-  },
-  {
-    key: "propertyCommon",
-    file: "property-common.webp",
-    title: "Homestay Spaces",
-    subtitle: "Image slot",
-    note: "Add additional authentic property photographs here",
     occupancy: "",
   },
 ];

@@ -3,23 +3,23 @@ import { messages } from "@/lib/links";
 
 export const rooms = [
   {
-    id: "dual-sharing",
-    name: "Dual Sharing Room",
-    occupancy: 2,
-    occupancyLabel: "2 Guests",
-    description:
-      "A comfortable accommodation option for two guests visiting the Statue of Unity and Ekta Nagar.",
-    image: images.dualSharing,
-    whatsappMessage: messages.dualSharing,
-  },
-  {
-    id: "quad-sharing",
-    name: "Quad Sharing Room",
+    id: "quad-sharing-deluxe",
+    name: "Quad Sharing Deluxe Room",
     occupancy: 4,
     occupancyLabel: "4 Guests",
     description:
-      "A spacious accommodation option for families and groups of up to four guests.",
-    image: images.quadSharing,
-    whatsappMessage: messages.quadSharing,
+      "A spacious deluxe room with two double beds, suitable for families and groups of up to four guests.",
+    image: images.quadSharingDeluxe,
+    whatsappMessage: messages.quadSharingDeluxe,
+  },
+  {
+    id: "trio-sharing-deluxe",
+    name: "Trio Sharing Deluxe Room",
+    occupancy: 3,
+    occupancyLabel: "3 Guests",
+    description:
+      "A comfortable deluxe room with a double bed and a single bed, suitable for three guests visiting the Statue of Unity.",
+    image: images.trioSharingDeluxe,
+    whatsappMessage: messages.trioSharingDeluxe,
   },
 ] as const;

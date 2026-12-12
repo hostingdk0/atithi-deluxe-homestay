@@ -15,16 +15,16 @@ export const galleryItems = [
     image: images.propertyExterior,
   },
   {
-    id: "dual",
-    category: "homestay" as const,
-    title: "Dual sharing room — illustrative",
-    image: images.dualSharing,
-  },
-  {
     id: "quad",
     category: "homestay" as const,
-    title: "Quad sharing room — illustrative",
-    image: images.quadSharing,
+    title: "Quad Sharing Deluxe Room",
+    image: images.quadSharingDeluxe,
+  },
+  {
+    id: "trio",
+    category: "homestay" as const,
+    title: "Trio Sharing Deluxe Room",
+    image: images.trioSharingDeluxe,
   },
   {
     id: "interior",
@@ -35,7 +35,7 @@ export const galleryItems = [
   {
     id: "spaces",
     category: "homestay" as const,
-    title: "Homestay spaces",
+    title: "Sitting area",
     image: images.propertyCommon,
   },
   {

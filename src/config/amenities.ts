@@ -12,7 +12,7 @@ export const aboutFeatures = [
   {
     id: "accommodation",
     title: "Comfortable AC Accommodation",
-    text: "Air-conditioned dual and quad sharing rooms for a restful stay.",
+    text: "Air-conditioned Quad Sharing Deluxe and Trio Sharing Deluxe rooms for a restful stay.",
   },
   {
     id: "families",

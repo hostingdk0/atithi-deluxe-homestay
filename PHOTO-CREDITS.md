@@ -12,5 +12,4 @@
 - Landscaped lawns and gardens with the Statue of Unity in the distance. Photo: Notthebestusername. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Statue_lawns.jpg
 - Asiatic lion photographed at a jungle safari park in India. Photo: Paül14. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Asiatic_Lion.jpg
 - Golden barrel cactus in a cactus garden display. Photo: Astur. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Kroenleinia_grusonii.jpg
-- Illustrative photograph of a clean dual sharing bedroom with white bedding and natural light. Photo: Pixabay / Pexels. License: Pexels License. Source: https://www.pexels.com/photo/white-bed-linen-271624/ (https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=1800)
-- Illustrative photograph of a spacious family bedroom with two beds, suitable for four guests. Photo: Choice Hotels International, Inc. License: CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Comfort_guestroom_prototype,_November_2017.jpg
+- Quad Sharing Deluxe Room, Trio Sharing Deluxe Room and sitting area photographs are original property photos of Atithi Deluxe Homestay.

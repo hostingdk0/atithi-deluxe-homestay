@@ -23,10 +23,10 @@ export const messages = {
     "Hello Atithi Deluxe Homestay, I would like to book a stay near the Statue of Unity. Please share room availability and pricing details.",
   enquire:
     "Hello Atithi Deluxe Homestay, I would like to enquire about room availability for my visit to the Statue of Unity.",
-  dualSharing:
-    "Hello Atithi Deluxe Homestay, I would like to enquire about availability and pricing for your Dual Sharing Room.",
-  quadSharing:
-    "Hello Atithi Deluxe Homestay, I would like to enquire about availability and pricing for your Quad Sharing Room.",
+  quadSharingDeluxe:
+    "Hello Atithi Deluxe Homestay, I would like to enquire about availability and pricing for your Quad Sharing Deluxe Room.",
+  trioSharingDeluxe:
+    "Hello Atithi Deluxe Homestay, I would like to enquire about availability and pricing for your Trio Sharing Deluxe Room.",
 };
 
 export function availabilityMessage(input: {
