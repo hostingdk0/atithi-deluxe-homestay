@@ -121,6 +121,24 @@
     "height": 1066,
     "alt": "Sitting area with chairs by the window at Atithi Deluxe Homestay"
   },
+  "galleryQuadWide": {
+    "src": "/images/rooms/gallery-quad-wide.webp",
+    "width": 1024,
+    "height": 519,
+    "alt": "Quad Sharing Deluxe Room at Atithi Deluxe Homestay"
+  },
+  "galleryQuadGold": {
+    "src": "/images/rooms/gallery-quad-gold.webp",
+    "width": 768,
+    "height": 1024,
+    "alt": "Deluxe bedroom at Atithi Deluxe Homestay"
+  },
+  "galleryQuadAngle": {
+    "src": "/images/rooms/gallery-quad-angle.webp",
+    "width": 768,
+    "height": 1024,
+    "alt": "Deluxe bedroom at Atithi Deluxe Homestay"
+  },
   "jungleSafari": {
     "src": "/images/destinations/jungle-safari.webp",
     "width": 1500,

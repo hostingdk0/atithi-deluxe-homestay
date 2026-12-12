@@ -2,21 +2,14 @@
 
 import { ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
 import Image from "next/image";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { Reveal } from "@/components/ui/Reveal";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { galleryFilters, galleryItems, type GalleryCategory } from "@/config/gallery";
-import { cn } from "@/lib/cn";
+import { galleryItems } from "@/config/gallery";
 
 export function GallerySection() {
-  const [filter, setFilter] = useState<GalleryCategory>("destination");
   const [active, setActive] = useState<number | null>(null);
   const [touchStart, setTouchStart] = useState<number | null>(null);
-
-  const items = useMemo(
-    () => galleryItems.filter((item) => item.category === filter),
-    [filter],
-  );
+  const items = galleryItems;
 
   const close = useCallback(() => setActive(null), []);
   const prev = useCallback(() => {
@@ -50,31 +43,7 @@ export function GallerySection() {
   return (
     <section id="gallery" className="scroll-section bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeading
-          label="A CLOSER LOOK"
-          title="Explore Our Stay and Destination"
-        />
-        <div className="mt-8 flex justify-center gap-3">
-          {galleryFilters.map((item) => (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => {
-                setFilter(item.id);
-                setActive(null);
-              }}
-              className={cn(
-                "rounded-full px-5 py-2 text-sm font-semibold transition duration-300",
-                filter === item.id
-                  ? "bg-charcoal text-white"
-                  : "bg-cream text-charcoal hover:bg-mist",
-              )}
-            >
-              {item.label}
-            </button>
-          ))}
-        </div>
-        <div className="gallery-masonry mt-10">
+        <div className="gallery-masonry">
           {items.map((item, index) => (
             <Reveal key={item.id} delay={index * 0.05}>
               <figure className="overflow-hidden rounded-2xl">
@@ -82,6 +51,7 @@ export function GallerySection() {
                   type="button"
                   onClick={() => setActive(index)}
                   className="group relative block w-full overflow-hidden"
+                  aria-label={item.image.alt}
                 >
                   <Image
                     src={item.image.src}
@@ -96,9 +66,6 @@ export function GallerySection() {
                   <span className="pointer-events-none absolute inset-0 grid place-items-center opacity-0 transition duration-300 group-hover:opacity-100">
                     <Maximize2 className="h-7 w-7 text-white" />
                   </span>
-                  <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-charcoal-dark/80 to-transparent p-4 text-left text-sm font-medium text-white">
-                    {item.title}
-                  </span>
                 </button>
               </figure>
             </Reveal>
@@ -111,7 +78,7 @@ export function GallerySection() {
           className="fixed inset-0 z-[80] flex items-center justify-center bg-charcoal-dark/92 p-4"
           role="dialog"
           aria-modal="true"
-          aria-label={current.title}
+          aria-label={current.image.alt}
           onClick={close}
         >
           <button
@@ -152,7 +119,6 @@ export function GallerySection() {
               height={current.image.height}
               className="max-h-[80vh] w-auto rounded-2xl object-contain"
             />
-            <p className="mt-3 text-center text-sm text-white">{current.title}</p>
           </div>
           <button
             type="button"
