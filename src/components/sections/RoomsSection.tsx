@@ -22,7 +22,8 @@ export function RoomsSection() {
         />
         <div className="mt-6 grid items-stretch gap-6 lg:mt-7 lg:grid-cols-2 lg:gap-8">
           {rooms.map((room, index) => {
-            const illustrative = Boolean(room.image.illustrative ?? room.image.placeholder);
+            const image = room.image;
+            const illustrative = Boolean(image.illustrative ?? image.placeholder);
 
             return (
               <Reveal key={room.id} delay={index * 0.08} scale={0.98} className="h-full">

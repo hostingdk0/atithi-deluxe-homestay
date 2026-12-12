@@ -1,7 +1,5 @@
 import manifest from "@/config/image-manifest.json";
 
-export const images = manifest;
-
 export type ImageAsset = {
   src: string;
   width: number;
@@ -9,4 +7,11 @@ export type ImageAsset = {
   alt: string;
   placeholder?: boolean;
   illustrative?: boolean;
+  credit?: string;
+  license?: string;
+  source?: string;
+};
+
+export const images = manifest as {
+  [K in keyof typeof manifest]: ImageAsset;
 };
