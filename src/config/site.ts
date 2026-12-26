@@ -1,3 +1,5 @@
+export const productionSiteUrl = "https://atithideluxehomestay.in";
+
 export const siteConfig = {
   name: "Atithi Deluxe Homestay",
   shortName: "Atithi Deluxe",
@@ -9,7 +11,10 @@ export const siteConfig = {
   browserTitle: "Atithi Deluxe Homestay – Near Statue of Unity",
   description:
     "Stay at Atithi Deluxe Homestay near the Statue of Unity, Ekta Nagar. Explore AC Quad Sharing Deluxe and Trio Sharing Deluxe rooms, free Wi-Fi and WhatsApp booking enquiries.",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL ?? productionSiteUrl).replace(
+    /\/$/,
+    "",
+  ),
   phoneDisplay: "+91 9428321533",
   phoneDigits: "919428321533",
   telHref: "tel:+919428321533",
